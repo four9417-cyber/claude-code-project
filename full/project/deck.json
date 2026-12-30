@@ -1,0 +1,58 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-30T04:20:00Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "สถานประกอบการที่ต้องการร่วมงานด้วย (แบบเต็ม)",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "list",
+  "true-1",
+  "true-2",
+  "true-3",
+  "osit-1",
+  "osit-2",
+  "osit-3",
+  "nbtc-1",
+  "nbtc-2",
+  "nbtc-3"
+ ],
+ "sections": {
+  "s1": {
+   "description": "ปกและสถานประกอบการที่สนใจ",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "TRUE Internet Corporation",
+   "start": "true-1"
+  },
+  "s3": {
+   "description": "OSIT ม.สงขลานครินทร์",
+   "start": "osit-1"
+  },
+  "s4": {
+   "description": "สำนักงาน กสทช. ภาค 4",
+   "start": "nbtc-1"
+  }
+ },
+ "faces": {
+  "pridi": {
+   "family": "Pridi",
+   "href": "https://fonts.googleapis.com/css2?family=Pridi:wght@500;600;700&display=swap"
+  },
+  "k2d": {
+   "family": "K2D",
+   "href": "https://fonts.googleapis.com/css2?family=K2D:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}

@@ -1,0 +1,39 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-25T17:47:31Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "สถานประกอบการที่ต้องการร่วมงานด้วย",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "true",
+  "osit",
+  "nbtc"
+ ],
+ "sections": {
+  "s1": {
+   "description": "สถานประกอบการที่สนใจ 3 แห่ง บริษัทละ 1 หน้า",
+   "start": "cover"
+  }
+ },
+ "faces": {
+  "prompt": {
+   "family": "Prompt",
+   "href": "https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap"
+  },
+  "sarabun": {
+   "family": "Sarabun",
+   "href": "https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap"
+  }
+ },
+ "designSystems": []
+}

@@ -1,0 +1,63 @@
+
+section{padding:112px 128px 150px;background:#F3F8F8;color:#24444F;font-family:'Sarabun',Tahoma,sans-serif;font-size:32px;line-height:1.5;display:flex;flex-direction:column;box-sizing:border-box}
+section.dark{background:#06283D;color:#C9DFE3}
+section.tint{background:#DCEBEC}
+h1,h2,h3,.num{font-family:'Prompt',Tahoma,sans-serif;color:#06283D;margin:0}
+h1{font-size:88px;line-height:1.3;font-weight:600}
+h2{font-size:56px;line-height:1.35;font-weight:600}
+h3{font-size:36px;line-height:1.4;font-weight:600}
+.dark h1,.dark h2,.dark h3{color:#F3F8F8}
+p{margin:0}
+.lead{font-size:32px;margin-top:12px}
+.eyebrow{font-family:'Prompt',Tahoma,sans-serif;font-size:28px;font-weight:600;color:#0B6B75}
+.dark .eyebrow{color:#F4AE4D}
+.src{position:absolute;left:128px;bottom:56px;width:1664px;font-size:24px;line-height:1.4;color:#4A6871}
+.dark .src{color:#A9C6CC}
+.row{display:flex;gap:32px;margin-top:48px}
+.card{flex:1;box-sizing:border-box;background:#FBFDFD;border-radius:20px;padding:36px 40px}
+.tint .card{background:#F3F8F8}
+.card p{margin-top:12px}
+.card.main{background:#06283D;color:#C9DFE3}
+.card.main h3{color:#F3F8F8}
+.card .tag{font-family:'Prompt',Tahoma,sans-serif;font-size:28px;font-weight:600;color:#0B6B75;margin:0 0 8px}
+.card.main .tag{color:#F4AE4D}
+.card .small{font-size:28px}
+.num{font-size:88px;line-height:1.2;font-weight:600;color:#0B6B75}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:32px 72px;margin-top:40px}
+.stats .num{margin:0}
+table{width:1664px;margin-top:36px;border-collapse:collapse;font-size:28px;line-height:1.4}
+th{font-family:'Prompt',Tahoma,sans-serif;font-weight:600;text-align:left;color:#F3F8F8;background:#06283D;padding:16px 24px}
+td{padding:16px 24px;border-bottom:2px solid #BFD5D8;vertical-align:top}
+.first{font-weight:600;color:#06283D}
+.hi{background:#FCE9CB;color:#06283D}
+.lab{position:absolute;margin:0;white-space:nowrap}
+.lab.b{font-family:'Prompt',Tahoma,sans-serif;font-weight:600;font-size:32px;color:#06283D}
+.lab.s{font-size:28px}
+ol,ul{margin:16px 0 0;padding-left:44px}
+li{margin-bottom:14px}
+.big .card{padding:52px 44px}
+.big .card h3{font-size:42px}
+.big .card p{font-size:34px;margin-top:20px}
+.big .card .tag{margin:0 0 12px}
+.big .stats{gap:52px 72px;margin-top:56px}
+.big .stats .num{font-size:104px}
+.big td{padding:22px 24px}
+.big li{font-size:36px;margin-bottom:22px}
+
+.one{display:flex;gap:48px;margin-top:36px}
+.one table{width:1090px;margin:0;font-size:32px}
+.one td{padding:20px 16px 20px 0}
+.one .k{width:230px;font-family:'Prompt',Tahoma,sans-serif;font-weight:600;color:#0B6B75}
+.one .card{flex:none;width:526px;padding:40px}
+.one .card li{margin-bottom:12px}
+.one .card .why{margin-top:28px}
+/*v4*/
+.tri{display:flex;gap:28px;margin-top:28px}
+.tri .card{padding:30px 32px;font-size:28px;line-height:1.4}
+.tri .card h3{font-size:32px;line-height:1.35}
+.tri .card p{margin-top:8px}
+.tri .card .sub{font-weight:600;color:#0B6B75;margin-top:16px}
+.tri .card.main .sub{color:#F4AE4D}
+.tri .card ul{margin-top:6px;padding-left:32px}
+.tri .card li{margin-bottom:4px}
+.tri .card.main li{margin-bottom:18px}
